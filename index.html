@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Little Buds Preschool — A Happy Place to Learn, Play and Grow</title>
+  <meta name="description" content="Little Buds Preschool in Vijayawada — play-based learning, safe environment, and caring teachers for ages 2–6." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo">
+        <svg class="logo__icon" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" fill="#FFF5F0"/>
+          <ellipse cx="22" cy="28" rx="10" ry="14" fill="#FF6B9D" transform="rotate(-25 22 28)"/>
+          <ellipse cx="32" cy="22" rx="10" ry="14" fill="#FFD93D" transform="rotate(5 32 22)"/>
+          <ellipse cx="42" cy="28" rx="10" ry="14" fill="#6BCB77" transform="rotate(25 42 28)"/>
+          <ellipse cx="26" cy="38" rx="9" ry="12" fill="#4D96FF" transform="rotate(-15 26 38)"/>
+          <ellipse cx="38" cy="38" rx="9" ry="12" fill="#FF8C42" transform="rotate(15 38 38)"/>
+          <circle cx="32" cy="34" r="6" fill="#8B5E3C"/>
+        </svg>
+        <span class="logo__text">
+          <span class="logo__name">Little Buds</span>
+          <span class="logo__tag">Preschool</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#home" class="nav__link active">Home</a>
+        <a href="#about" class="nav__link">About</a>
+        <a href="#programs" class="nav__link">Programs</a>
+        <a href="#facilities" class="nav__link">Facilities</a>
+        <a href="#gallery" class="nav__link">Gallery</a>
+        <a href="#team" class="nav__link">Team</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </nav>
+
+      <a href="#contact" class="btn btn--pink header__cta">Enroll Now</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero__blob hero__blob--pink"></div>
+      <div class="hero__blob hero__blob--yellow"></div>
+      <div class="hero__blob hero__blob--green"></div>
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow">Welcome to Little Buds</p>
+          <h1 class="hero__title">
+            A Happy Place to
+            <span class="c-red">Learn</span>,
+            <span class="c-blue">Play</span>
+            and
+            <span class="c-green">Grow</span>
+          </h1>
+          <p class="hero__text">
+            Nurturing young minds with love, creativity and play-based learning
+            in a safe, joyful environment where every child blossoms.
+          </p>
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--pink">Enroll Now</a>
+            <a href="#about" class="btn btn--outline">Discover More</a>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__frame">
+            <img
+              src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=800&q=80"
+              alt="Happy preschool kid smiling"
+              width="560"
+              height="620"
+            />
+          </div>
+          <svg class="deco deco--sun" viewBox="0 0 80 80" aria-hidden="true">
+            <circle cx="40" cy="40" r="18" fill="#FFD93D"/>
+            <g stroke="#FFD93D" stroke-width="4" stroke-linecap="round">
+              <line x1="40" y1="4" x2="40" y2="14"/><line x1="40" y1="66" x2="40" y2="76"/>
+              <line x1="4" y1="40" x2="14" y2="40"/><line x1="66" y1="40" x2="76" y2="40"/>
+              <line x1="14" y1="14" x2="21" y2="21"/><line x1="59" y1="59" x2="66" y2="66"/>
+              <line x1="66" y1="14" x2="59" y2="21"/><line x1="21" y1="59" x2="14" y2="66"/>
+            </g>
+          </svg>
+          <svg class="deco deco--rainbow" viewBox="0 0 120 70" aria-hidden="true">
+            <path d="M10 60 A50 50 0 0 1 110 60" fill="none" stroke="#FF6B9D" stroke-width="8" stroke-linecap="round"/>
+            <path d="M18 60 A42 42 0 0 1 102 60" fill="none" stroke="#FFD93D" stroke-width="8" stroke-linecap="round"/>
+            <path d="M26 60 A34 34 0 0 1 94 60" fill="none" stroke="#6BCB77" stroke-width="8" stroke-linecap="round"/>
+            <path d="M34 60 A26 26 0 0 1 86 60" fill="none" stroke="#4D96FF" stroke-width="8" stroke-linecap="round"/>
+          </svg>
+          <span class="deco deco--star deco--star-1">★</span>
+          <span class="deco deco--star deco--star-2">✦</span>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="features-bar">
+          <div class="feature-item">
+            <div class="feature-item__icon" style="--c:#FF6B9D">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a4 4 0 014 4v1h1a3 3 0 010 6h-1v1a4 4 0 01-8 0v-1H7a3 3 0 010-6h1V6a4 4 0 014-4z"/><circle cx="9" cy="10" r="1" fill="currentColor"/><circle cx="15" cy="10" r="1" fill="currentColor"/></svg>
+            </div>
+            <span>Play-Based Learning</span>
+          </div>
+          <div class="feature-item">
+            <div class="feature-item__icon" style="--c:#4D96FF">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <span>Safe &amp; Caring Environment</span>
+          </div>
+          <div class="feature-item">
+            <div class="feature-item__icon" style="--c:#6BCB77">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <span>Qualified Teachers</span>
+          </div>
+          <div class="feature-item">
+            <div class="feature-item__icon" style="--c:#FFD93D">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L15 8.5 22 9.5 17 14.5 18.5 21.5 12 18 5.5 21.5 7 14.5 2 9.5 9 8.5z"/></svg>
+            </div>
+            <span>Holistic Development</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__media">
+          <div class="about__img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1571210862729-39b16eda9c0d?w=800&q=80"
+              alt="Preschool kids playing outdoors"
+              width="560"
+              height="420"
+            />
+          </div>
+          <div class="about__badge">
+            <strong>10+</strong>
+            <span>Years of Care</span>
+          </div>
+        </div>
+        <div class="about__content">
+          <p class="eyebrow">About Us</p>
+          <h2>Where Little Hearts Bloom Every Day</h2>
+          <p>
+            At Little Buds Preschool, we believe every child is unique and full of potential.
+            Our warm, stimulating spaces and experienced educators help children build
+            confidence, curiosity and kindness through joyful discovery.
+          </p>
+          <p>
+            From their first steps into playgroup to preparing for primary school,
+            we partner with families to give every little bud the roots and wings they need.
+          </p>
+          <div class="vm-cards">
+            <article class="vm-card">
+              <div class="vm-card__icon" style="--c:#FF6B9D">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+              </div>
+              <div>
+                <h3>Our Vision</h3>
+                <p>To be a trusted home of joyful learning where every child thrives with confidence and compassion.</p>
+              </div>
+            </article>
+            <article class="vm-card">
+              <div class="vm-card__icon" style="--c:#4D96FF">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 00-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 012-3.95A12.88 12.88 0 0122 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 01-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+              </div>
+              <div>
+                <h3>Our Mission</h3>
+                <p>To nurture young minds through play, creativity and care in a safe, inclusive environment.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs -->
+    <section class="section section--soft programs" id="programs">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">What We Offer</p>
+          <h2>Our Programs</h2>
+          <p class="section__lead">Age-appropriate, fun and engaging programs designed for every stage of early childhood.</p>
+        </div>
+        <div class="programs__grid">
+          <article class="program-card">
+            <div class="program-card__img">
+              <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=600&q=80" alt="Toddler with colorful toys" />
+              <span class="program-card__age">2–3 Years</span>
+            </div>
+            <div class="program-card__body">
+              <h3>Playgroup</h3>
+              <p>Gentle introduction to school life with sensory play, songs, and social bonding in a loving setting.</p>
+              <a href="#contact" class="link-arrow">Enroll <span>→</span></a>
+            </div>
+          </article>
+          <article class="program-card">
+            <div class="program-card__img">
+              <img src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?w=600&q=80" alt="Little kids painting together" />
+              <span class="program-card__age">3–4 Years</span>
+            </div>
+            <div class="program-card__body">
+              <h3>Nursery</h3>
+              <p>Creative exploration, early literacy and number sense through hands-on activities and storytelling.</p>
+              <a href="#contact" class="link-arrow">Enroll <span>→</span></a>
+            </div>
+          </article>
+          <article class="program-card">
+            <div class="program-card__img">
+              <img src="https://images.unsplash.com/photo-1544776193-352d25ca82cd?w=600&q=80" alt="Happy preschool kids in class" />
+              <span class="program-card__age">4–6 Years</span>
+            </div>
+            <div class="program-card__body">
+              <h3>LKG – UKG</h3>
+              <p>School readiness with language, maths, science curiosity and confidence-building group projects.</p>
+              <a href="#contact" class="link-arrow">Enroll <span>→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facilities -->
+    <section class="section facilities" id="facilities">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Our Campus</p>
+          <h2>Our Facilities</h2>
+          <p class="section__lead">Thoughtfully designed spaces that keep children safe, curious and comfortable every day.</p>
+        </div>
+        <div class="facilities__grid">
+          <article class="facility-card">
+            <div class="facility-card__media">
+              <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?w=400&q=80" alt="Kids in spacious classroom" />
+            </div>
+            <h3>Spacious Classrooms</h3>
+          </article>
+          <article class="facility-card">
+            <div class="facility-card__media">
+              <img src="https://images.unsplash.com/photo-1571210862729-39b16eda9c0d?w=400&q=80" alt="Kids in outdoor play area" />
+            </div>
+            <h3>Play Area</h3>
+          </article>
+          <article class="facility-card">
+            <div class="facility-card__media facility-card__media--icon" style="--bg:#FFE8F0">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="12" width="32" height="24" rx="4" fill="#FF6B9D"/><rect x="14" y="18" width="8" height="6" rx="1" fill="#fff"/><rect x="26" y="18" width="8" height="6" rx="1" fill="#fff"/><circle cx="18" cy="30" r="3" fill="#FFD93D"/><circle cx="30" cy="30" r="3" fill="#4D96FF"/></svg>
+            </div>
+            <h3>Learning Materials</h3>
+          </article>
+          <article class="facility-card">
+            <div class="facility-card__media facility-card__media--icon" style="--bg:#E8F4FF">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 10h10v28H14a2 2 0 01-2-2V10z" fill="#4D96FF"/><path d="M26 10h10v26a2 2 0 01-2 2H26V10z" fill="#6BCB77"/><path d="M14 14h6M14 20h6M28 14h6M28 20h6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Reading Corner</h3>
+          </article>
+          <article class="facility-card">
+            <div class="facility-card__media">
+              <img src="https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=400&q=80" alt="Kids toys in activity area" />
+            </div>
+            <h3>Activity Area</h3>
+          </article>
+          <article class="facility-card">
+            <div class="facility-card__media facility-card__media--icon" style="--bg:#E8FFF0">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="14" width="28" height="20" rx="3" fill="#6BCB77"/><circle cx="24" cy="24" r="6" fill="#fff"/><circle cx="24" cy="24" r="3" fill="#333"/><rect x="20" y="8" width="8" height="6" rx="2" fill="#4D96FF"/></svg>
+            </div>
+            <h3>Safety &amp; Security</h3>
+          </article>
+          <article class="facility-card">
+            <div class="facility-card__media facility-card__media--icon" style="--bg:#FFF8E8">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 20h20v16a4 4 0 01-4 4H18a4 4 0 01-4-4V20z" fill="#4D96FF"/><path d="M18 20v-4a6 6 0 0112 0v4" fill="none" stroke="#4D96FF" stroke-width="3"/><circle cx="24" cy="30" r="3" fill="#fff"/></svg>
+            </div>
+            <h3>Hygiene &amp; Cleanliness</h3>
+          </article>
+          <article class="facility-card">
+            <div class="facility-card__media facility-card__media--icon" style="--bg:#FFF3E0">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="20" width="28" height="14" rx="3" fill="#FFD93D"/><path d="M34 24h4l4 6v4h-8V24z" fill="#FF8C42"/><circle cx="14" cy="34" r="4" fill="#333"/><circle cx="30" cy="34" r="4" fill="#333"/><rect x="10" y="24" width="8" height="6" rx="1" fill="#fff"/></svg>
+            </div>
+            <h3>Transportation</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Activities -->
+    <section class="section section--soft activities" id="activities">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Learning Through Fun</p>
+          <h2>Our Activities</h2>
+          <p class="section__lead">A rich mix of creative, physical and joyful experiences that spark every child’s growth.</p>
+        </div>
+        <div class="activities__grid">
+          <div class="activity-item" style="--c:#FF6B9D">
+            <div class="activity-item__icon">🎨</div>
+            <h3>Art &amp; Craft</h3>
+          </div>
+          <div class="activity-item" style="--c:#4D96FF">
+            <div class="activity-item__icon">✏️</div>
+            <h3>Drawing</h3>
+          </div>
+          <div class="activity-item" style="--c:#FFD93D">
+            <div class="activity-item__icon">🎵</div>
+            <h3>Music &amp; Dance</h3>
+          </div>
+          <div class="activity-item" style="--c:#6BCB77">
+            <div class="activity-item__icon">📖</div>
+            <h3>Storytelling</h3>
+          </div>
+          <div class="activity-item" style="--c:#FF8C42">
+            <div class="activity-item__icon">🎤</div>
+            <h3>Rhymes</h3>
+          </div>
+          <div class="activity-item" style="--c:#9B59B6">
+            <div class="activity-item__icon">⚽</div>
+            <h3>Outdoor Games</h3>
+          </div>
+          <div class="activity-item" style="--c:#1ABC9C">
+            <div class="activity-item__icon">🧩</div>
+            <h3>Fun Learning</h3>
+          </div>
+          <div class="activity-item" style="--c:#E74C3C">
+            <div class="activity-item__icon">🎉</div>
+            <h3>Celebrations</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Memories</p>
+          <h2>Our Gallery</h2>
+          <p class="section__lead">Glimpses of laughter, learning and celebrations at Little Buds.</p>
+        </div>
+        <div class="gallery__filters" role="tablist">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="events">School Events</button>
+          <button class="filter-btn" data-filter="classes">Classes</button>
+          <button class="filter-btn" data-filter="celebrations">Celebrations</button>
+        </div>
+        <div class="gallery__grid">
+          <figure class="gallery__item" data-cat="classes">
+            <img src="https://images.unsplash.com/photo-1544776193-352d25ca82cd?w=600&q=80" alt="Little kids in classroom" />
+          </figure>
+          <figure class="gallery__item" data-cat="events">
+            <img src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?w=600&q=80" alt="Kids art event" />
+          </figure>
+          <figure class="gallery__item" data-cat="celebrations">
+            <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=600&q=80" alt="Toddler celebration fun" />
+          </figure>
+          <figure class="gallery__item" data-cat="classes">
+            <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?w=600&q=80" alt="Preschool kids learning together" />
+          </figure>
+          <figure class="gallery__item" data-cat="celebrations">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=600&q=80" alt="Happy preschool kid celebration" />
+          </figure>
+          <figure class="gallery__item" data-cat="events">
+            <img src="https://images.unsplash.com/photo-1571210862729-39b16eda9c0d?w=600&q=80" alt="Kids outdoor school activity" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section class="section section--soft team" id="team">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Meet Our Educators</p>
+          <h2>Our Team</h2>
+          <p class="section__lead">Caring professionals dedicated to your child’s happiness and growth.</p>
+        </div>
+        <div class="team__grid">
+          <article class="team-card">
+            <div class="team-card__photo team-card__avatar" style="--bg:#FFE0EC; --fg:#FF4D8D" aria-hidden="true">AR</div>
+            <h3>Mrs. Anjali Rao</h3>
+            <p>Principal</p>
+          </article>
+          <article class="team-card">
+            <div class="team-card__photo team-card__avatar" style="--bg:#E8F4FF; --fg:#4D96FF" aria-hidden="true">PK</div>
+            <h3>Mrs. Priya K</h3>
+            <p>Class Teacher</p>
+          </article>
+          <article class="team-card">
+            <div class="team-card__photo team-card__avatar" style="--bg:#E8FFF0; --fg:#2EA44F" aria-hidden="true">SM</div>
+            <h3>Mrs. Sneha M</h3>
+            <p>Class Teacher</p>
+          </article>
+          <article class="team-card">
+            <div class="team-card__photo team-card__avatar" style="--bg:#FFF3E0; --fg:#FF8C42" aria-hidden="true">DR</div>
+            <h3>Mrs. Divya R</h3>
+            <p>Activity Teacher</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__info">
+          <p class="eyebrow">Get In Touch</p>
+          <h2>Contact Us</h2>
+          <p>We’d love to hear from you. Reach out to visit the campus or begin enrollment.</p>
+          <ul class="contact__list">
+            <li>
+              <span class="contact__icon" style="--c:#FF6B9D">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              </span>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:+919876543210">+91 98765 43210</a>
+              </div>
+            </li>
+            <li>
+              <span class="contact__icon" style="--c:#4D96FF">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </span>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:hello@littlebuds.edu.in">hello@littlebuds.edu.in</a>
+              </div>
+            </li>
+            <li>
+              <span class="contact__icon" style="--c:#6BCB77">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <div>
+                <strong>Location</strong>
+                <span>Vijayawada, Andhra Pradesh</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <form class="contact__form" id="contactForm">
+          <h3>Send Us a Message</h3>
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            <span>Phone Number</span>
+            <input type="tel" name="phone" placeholder="Your phone number" required />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="4" placeholder="How can we help?" required></textarea>
+          </label>
+          <button type="submit" class="btn btn--pink btn--full">Send Message</button>
+          <p class="form-success" id="formSuccess" hidden>Thank you! We’ll get back to you soon.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="currentColor"/>
+      </svg>
+    </div>
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#home" class="logo logo--light">
+          <svg class="logo__icon" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="30" fill="#1a3a5c"/>
+            <ellipse cx="22" cy="28" rx="10" ry="14" fill="#FF6B9D" transform="rotate(-25 22 28)"/>
+            <ellipse cx="32" cy="22" rx="10" ry="14" fill="#FFD93D" transform="rotate(5 32 22)"/>
+            <ellipse cx="42" cy="28" rx="10" ry="14" fill="#6BCB77" transform="rotate(25 42 28)"/>
+            <ellipse cx="26" cy="38" rx="9" ry="12" fill="#4D96FF" transform="rotate(-15 26 38)"/>
+            <ellipse cx="38" cy="38" rx="9" ry="12" fill="#FF8C42" transform="rotate(15 38 38)"/>
+            <circle cx="32" cy="34" r="6" fill="#8B5E3C"/>
+          </svg>
+          <span class="logo__text">
+            <span class="logo__name">Little Buds</span>
+            <span class="logo__tag">Preschool</span>
+          </span>
+        </a>
+        <p>A happy place to learn, play and grow — nurturing young minds with love and creativity.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer__links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Programs</h4>
+        <ul class="footer__links">
+          <li><a href="#programs">Playgroup</a></li>
+          <li><a href="#programs">Nursery</a></li>
+          <li><a href="#programs">LKG – UKG</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Info</h4>
+        <ul class="footer__links">
+          <li>+91 98765 43210</li>
+          <li>hello@littlebuds.edu.in</li>
+          <li>Vijayawada, AP</li>
+        </ul>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#0B2540"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="footer__grass" aria-hidden="true"></div>
+      <p>© 2025 Little Buds Preschool. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
