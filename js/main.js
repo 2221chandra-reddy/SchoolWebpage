@@ -177,7 +177,13 @@
     if (enrollModal?.open) enrollModal.close();
   };
 
-  openEnrollBtns.forEach((btn) => btn.addEventListener("click", openEnroll));
+  openEnrollBtns.forEach((btn) =>
+    btn.addEventListener("click", () => {
+      nav.classList.remove("open");
+      navToggle?.setAttribute("aria-expanded", "false");
+      openEnroll();
+    })
+  );
   enrollClose?.addEventListener("click", closeEnroll);
 
   enrollForm?.addEventListener("submit", (e) => {
