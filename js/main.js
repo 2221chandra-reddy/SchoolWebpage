@@ -20,6 +20,10 @@
   const backTop = document.getElementById("backTop");
   const pageLoader = document.getElementById("pageLoader");
   const openEnrollBtns = document.querySelectorAll("[data-open-enroll]");
+  const scrollProgress = document.getElementById("scrollProgress");
+  const topBanner = document.getElementById("topBanner");
+  const bannerClose = document.getElementById("bannerClose");
+  const WHATSAPP_NUMBER = "918688734252";
 
   /* Logo loader — 2 seconds */
   const hideLoader = () => pageLoader?.classList.add("hide");
@@ -27,6 +31,18 @@
     setTimeout(hideLoader, 2000);
   });
   setTimeout(hideLoader, 2500);
+
+  /* Top admissions banner */
+  if (topBanner && !sessionStorage.getItem("kflBannerClosed")) {
+    document.body.classList.add("has-banner");
+  } else if (topBanner) {
+    topBanner.classList.add("hidden");
+  }
+  bannerClose?.addEventListener("click", () => {
+    topBanner?.classList.add("hidden");
+    document.body.classList.remove("has-banner");
+    sessionStorage.setItem("kflBannerClosed", "1");
+  });
 
   /* Mobile nav */
   navToggle?.addEventListener("click", () => {
@@ -54,15 +70,43 @@
     });
   };
 
-  /* Header + back-to-top */
+  /* Header + back-to-top + scroll progress */
   const onScrollUI = () => {
     header.style.boxShadow =
       window.scrollY > 8 ? "0 8px 24px rgba(11, 37, 64, 0.06)" : "none";
     backTop?.classList.toggle("show", window.scrollY > 500);
     setActiveLink();
+    if (scrollProgress) {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+      scrollProgress.style.width = `${pct}%`;
+    }
   };
   window.addEventListener("scroll", onScrollUI, { passive: true });
   onScrollUI();
+
+  /* Hero image slider */
+  const heroSlides = document.querySelectorAll(".hero-slider__img");
+  const heroDots = document.getElementById("heroDots");
+  let heroIndex = 0;
+  if (heroSlides.length && heroDots) {
+    const goHero = (i) => {
+      heroSlides[heroIndex].classList.remove("is-active");
+      heroDots.children[heroIndex]?.classList.remove("active");
+      heroIndex = i;
+      heroSlides[heroIndex].classList.add("is-active");
+      heroDots.children[heroIndex]?.classList.add("active");
+    };
+    heroSlides.forEach((_, i) => {
+      const dot = document.createElement("button");
+      dot.type = "button";
+      dot.setAttribute("aria-label", `Show slide ${i + 1}`);
+      if (i === 0) dot.classList.add("active");
+      dot.addEventListener("click", () => goHero(i));
+      heroDots.appendChild(dot);
+    });
+    setInterval(() => goHero((heroIndex + 1) % heroSlides.length), 4200);
+  }
 
   backTop?.addEventListener("click", () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -186,24 +230,35 @@
   );
   enrollClose?.addEventListener("click", closeEnroll);
 
+  const openWhatsApp = (text) => {
+    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+    window.open(url, "_blank", "noopener");
+  };
+
   enrollForm?.addEventListener("submit", (e) => {
     e.preventDefault();
+    const data = new FormData(enrollForm);
+    const msg = `Hi Kidz Fun Learn,\nI want to enroll my child.\n\nParent: ${data.get("parent")}\nPhone: ${data.get("phone")}\nProgram: ${data.get("program")}\nChild Age: ${data.get("age")}`;
     enrollSuccess.hidden = false;
+    openWhatsApp(msg);
     setTimeout(() => {
       closeEnroll();
       enrollSuccess.hidden = true;
       enrollForm.reset();
-    }, 1600);
+    }, 1200);
   });
 
-  /* Contact form */
+  /* Contact form → WhatsApp */
   contactForm?.addEventListener("submit", (e) => {
     e.preventDefault();
+    const data = new FormData(contactForm);
+    const msg = `Hi Kidz Fun Learn,\n\nName: ${data.get("name")}\nPhone: ${data.get("phone")}\nMessage: ${data.get("message")}`;
     formSuccess.hidden = false;
-    contactForm.reset();
+    openWhatsApp(msg);
     setTimeout(() => {
       formSuccess.hidden = true;
-    }, 4000);
+      contactForm.reset();
+    }, 2500);
   });
 
   /* Escape closes overlays */
@@ -211,6 +266,61 @@
     if (e.key === "Escape") {
       closeLightbox();
       closeEnroll();
+    }
+  });
+
+  /* Jolly Phonics sound board */
+  const phonicsBoard = document.getElementById("phonicsBoard");
+  const phonicsNote = document.getElementById("phonicsNote");
+  const phonicsHints = {
+    s: "sssnake — /s/",
+    a: "apple — /a/",
+    t: "tennis — /t/",
+    i: "insect — /i/",
+    p: "pop — /p/",
+    n: "nose — /n/",
+    c: "cat — /k/",
+    k: "kite — /k/",
+    e: "egg — /e/",
+    h: "hat — /h/",
+    r: "robot — /r/",
+    m: "mouse — /m/",
+    d: "drum — /d/",
+    g: "girl — /g/",
+    o: "orange — /o/",
+    u: "umbrella — /u/",
+    l: "leg — /l/",
+    f: "fish — /f/",
+    b: "bat — /b/",
+    ai: "rain — /ai/",
+    j: "jelly — /j/",
+    oa: "boat — /oa/",
+    ie: "pie — /ie/",
+    ee: "bee — /ee/",
+  };
+
+  const speakSound = (sound) => {
+    if (!("speechSynthesis" in window)) {
+      if (phonicsNote) phonicsNote.textContent = `Sound: /${sound}/ — ${phonicsHints[sound] || sound}`;
+      return;
+    }
+    window.speechSynthesis.cancel();
+    const utter = new SpeechSynthesisUtterance(sound);
+    utter.rate = 0.75;
+    utter.pitch = 1.15;
+    utter.lang = "en-GB";
+    window.speechSynthesis.speak(utter);
+  };
+
+  phonicsBoard?.addEventListener("click", (e) => {
+    const key = e.target.closest(".phonics__key");
+    if (!key) return;
+    phonicsBoard.querySelectorAll(".phonics__key").forEach((k) => k.classList.remove("active"));
+    key.classList.add("active");
+    const sound = key.dataset.sound;
+    speakSound(sound);
+    if (phonicsNote) {
+      phonicsNote.textContent = `Now sounding: ${sound.toUpperCase()} — ${phonicsHints[sound] || `/${sound}/`}`;
     }
   });
 })();

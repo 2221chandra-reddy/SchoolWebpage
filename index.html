@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kidz Fun Learn — Pre-Primary School | Learn, Play and Grow</title>
-  <meta name="description" content="Kidz Fun Learn Pre-Primary School in LB Nagar, Hyderabad — play-based learning, safe environment, and caring teachers for ages 2–6." />
+  <meta name="description" content="Kidz Fun Learn Pre-Primary School in LB Nagar, Hyderabad — CBSE curriculum with Cambridge-inspired learning and Jolly Phonics for ages 2–6." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -17,6 +17,18 @@
     </div>
   </div>
 
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <div class="top-banner" id="topBanner">
+    <div class="container top-banner__inner">
+      <p><strong>Admissions Open 2025–26</strong> — CBSE + Cambridge-inspired + Jolly Phonics · Limited seats in LB Nagar</p>
+      <div class="top-banner__actions">
+        <button type="button" class="top-banner__cta" data-open-enroll>Apply Now</button>
+        <button type="button" class="top-banner__close" id="bannerClose" aria-label="Dismiss banner">×</button>
+      </div>
+    </div>
+  </div>
+
   <header class="header" id="header">
     <div class="container header__inner">
       <a href="#home" class="logo">
@@ -26,6 +38,7 @@
       <nav class="nav" id="nav" aria-label="Main">
         <a href="#home" class="nav__link active">Home</a>
         <a href="#about" class="nav__link">About</a>
+        <a href="#curriculum" class="nav__link">Curriculum</a>
         <a href="#programs" class="nav__link">Programs</a>
         <a href="#facilities" class="nav__link">Facilities</a>
         <a href="#gallery" class="nav__link">Gallery</a>
@@ -58,38 +71,43 @@
             <span class="c-green">Grow</span>
           </h1>
           <p class="hero__text">
-            Nurturing young minds with love, creativity and play-based learning
-            in a safe, joyful environment where every child blossoms.
+            An international-standard early years journey — CBSE curriculum with
+            Cambridge-inspired learning and Jolly Phonics letter sounds, delivered
+            through joyful, play-based discovery.
           </p>
+          <div class="hero__pills" aria-label="Curriculum highlights">
+            <span>CBSE Curriculum</span>
+            <span>Cambridge-Inspired</span>
+            <span>Jolly Phonics</span>
+          </div>
           <div class="hero__actions">
             <button type="button" class="btn btn--pink" data-open-enroll>Enroll Now</button>
-            <a href="#about" class="btn btn--outline">Discover More</a>
+            <a href="#curriculum" class="btn btn--outline">Explore Curriculum</a>
           </div>
           <div class="hero__trust">
             <div class="hero__avatars" aria-hidden="true">
-              <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=80&q=80" alt="" />
-              <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=80&q=80" alt="" />
-              <img src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?w=80&q=80" alt="" />
+              <img src="assets/images/1.png" alt="" />
+              <img src="assets/images/2.png" alt="" />
+              <img src="assets/images/3.png" alt="" />
             </div>
             <p><strong>200+</strong> happy families trust Kidz Fun Learn</p>
           </div>
         </div>
         <div class="hero__visual reveal">
-          <div class="hero__frame">
-            <img
-              src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=800&q=80"
-              alt="Happy preschool kid smiling"
-              width="560"
-              height="620"
-            />
+          <div class="hero__frame hero-slider" id="heroSlider">
+            <img class="hero-slider__img is-active" src="assets/images/1.png" alt="LKG UKG learning at Kidz Fun Learn" width="560" height="620" />
+            <img class="hero-slider__img" src="assets/images/2.png" alt="Nursery kids at Kidz Fun Learn" width="560" height="620" />
+            <img class="hero-slider__img" src="assets/images/3.png" alt="Playgroup kids at Kidz Fun Learn" width="560" height="620" />
+            <img class="hero-slider__img" src="assets/images/about_school.png" alt="Campus life at Kidz Fun Learn" width="560" height="620" />
+            <div class="hero-slider__dots" id="heroDots" aria-label="Hero slides"></div>
           </div>
           <div class="hero__float hero__float--rating">
             <span>★ 4.9</span>
             <small>Parent Rating</small>
           </div>
           <div class="hero__float hero__float--safe">
-            <span>CCTV</span>
-            <small>Campus Secured</small>
+            <span>CBSE+</span>
+            <small>Jolly Phonics</small>
           </div>
           <svg class="deco deco--sun" viewBox="0 0 80 80" aria-hidden="true">
             <circle cx="40" cy="40" r="18" fill="#FFD93D"/>
@@ -115,21 +133,21 @@
         <div class="features-bar reveal">
           <div class="feature-item">
             <div class="feature-item__icon" style="--c:#FF6B9D">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a4 4 0 014 4v1h1a3 3 0 010 6h-1v1a4 4 0 01-8 0v-1H7a3 3 0 010-6h1V6a4 4 0 014-4z"/><circle cx="9" cy="10" r="1" fill="currentColor"/><circle cx="15" cy="10" r="1" fill="currentColor"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
             </div>
-            <span>Play-Based Learning</span>
+            <span>CBSE Curriculum</span>
           </div>
           <div class="feature-item">
             <div class="feature-item__icon" style="--c:#4D96FF">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg>
             </div>
-            <span>Safe &amp; Caring Environment</span>
+            <span>Cambridge-Inspired</span>
           </div>
           <div class="feature-item">
             <div class="feature-item__icon" style="--c:#6BCB77">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
             </div>
-            <span>Qualified Teachers</span>
+            <span>Jolly Phonics Sounds</span>
           </div>
           <div class="feature-item">
             <div class="feature-item__icon" style="--c:#FFD93D">
@@ -183,12 +201,13 @@
           <h2>Where Little Hearts Bloom Every Day</h2>
           <p>
             At Kidz Fun Learn, we believe every child is unique and full of potential.
-            Our warm, stimulating spaces and experienced educators help children build
-            confidence, curiosity and kindness through joyful discovery.
+            Our educators blend CBSE foundations with Cambridge-inspired inquiry and
+            Jolly Phonics, so children build confidence, curiosity and kindness through joyful discovery.
           </p>
           <p>
             From their first steps into playgroup to preparing for primary school,
-            we partner with families to give every little bud the roots and wings they need.
+            we partner with families to give every child strong literacy roots and
+            the wings to thrive in an international-standard learning environment.
           </p>
           <div class="vm-cards">
             <article class="vm-card">
@@ -214,12 +233,143 @@
       </div>
     </section>
 
+    <section class="section curriculum" id="curriculum">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Academic Excellence</p>
+          <h2>World-Class Early Years Curriculum</h2>
+          <p class="section__lead">
+            A premium blend of CBSE structure, Cambridge-inspired thinking skills, and Jolly Phonics —
+            designed for confident readers, curious minds and future-ready learners.
+          </p>
+        </div>
+
+        <div class="curriculum__badges reveal" aria-label="Curriculum partners">
+          <div class="curriculum__badge">
+            <strong>CBSE</strong>
+            <span>Aligned Foundation</span>
+          </div>
+          <div class="curriculum__badge">
+            <strong>Cambridge</strong>
+            <span>Inspired Approach</span>
+          </div>
+          <div class="curriculum__badge">
+            <strong>Jolly Phonics</strong>
+            <span>Letter Sounds</span>
+          </div>
+        </div>
+
+        <div class="curriculum__grid">
+          <article class="curriculum-card reveal">
+            <div class="curriculum-card__top" style="--accent:#ff4d8d">
+              <span class="curriculum-card__tag">Core Framework</span>
+              <h3>CBSE Curriculum</h3>
+            </div>
+            <p>
+              A structured Indian board foundation that builds strong academics in language,
+              numeracy and life skills — with clear milestones from Playgroup to UKG.
+            </p>
+            <ul class="curriculum-card__list">
+              <li>Age-wise learning outcomes</li>
+              <li>Strong literacy &amp; numeracy base</li>
+              <li>Values, discipline &amp; school readiness</li>
+              <li>Smooth transition to Grade 1</li>
+            </ul>
+          </article>
+
+          <article class="curriculum-card reveal">
+            <div class="curriculum-card__top" style="--accent:#4d96ff">
+              <span class="curriculum-card__tag">Global Approach</span>
+              <h3>Cambridge-Inspired Learning</h3>
+            </div>
+            <p>
+              Inquiry-led classrooms that encourage children to explore, question, collaborate
+              and express — building confidence beyond textbooks.
+            </p>
+            <ul class="curriculum-card__list">
+              <li>Thinking &amp; problem-solving skills</li>
+              <li>Creative expression &amp; communication</li>
+              <li>Project-based discovery activities</li>
+              <li>International-standard pedagogy</li>
+            </ul>
+          </article>
+
+          <article class="curriculum-card curriculum-card--featured reveal">
+            <div class="curriculum-card__top" style="--accent:#2ea44f">
+              <span class="curriculum-card__tag">Signature Program</span>
+              <h3>Jolly Phonics Letter Sounds</h3>
+            </div>
+            <p>
+              Children learn letter sounds through songs, actions and multisensory play —
+              making reading joyful, fast and natural from the earliest years.
+            </p>
+            <ul class="curriculum-card__list">
+              <li>42 letter sounds with actions</li>
+              <li>Blending for early reading</li>
+              <li>Listening, speaking &amp; spelling</li>
+              <li>Confidence in English literacy</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="phonics reveal">
+          <div class="phonics__head">
+            <div>
+              <p class="eyebrow">Interactive Preview</p>
+              <h3>Jolly Phonics Sound Board</h3>
+              <p>Tap a letter to hear how we introduce sounds in class.</p>
+            </div>
+          </div>
+          <div class="phonics__board" id="phonicsBoard" aria-label="Jolly Phonics letter sounds">
+            <button type="button" class="phonics__key" data-sound="s" style="--pc:#e63956"><span>s</span><small>/s/</small></button>
+            <button type="button" class="phonics__key" data-sound="a" style="--pc:#4d96ff"><span>a</span><small>/a/</small></button>
+            <button type="button" class="phonics__key" data-sound="t" style="--pc:#2ea44f"><span>t</span><small>/t/</small></button>
+            <button type="button" class="phonics__key" data-sound="i" style="--pc:#ff8c42"><span>i</span><small>/i/</small></button>
+            <button type="button" class="phonics__key" data-sound="p" style="--pc:#9b59b6"><span>p</span><small>/p/</small></button>
+            <button type="button" class="phonics__key" data-sound="n" style="--pc:#1abc9c"><span>n</span><small>/n/</small></button>
+            <button type="button" class="phonics__key" data-sound="c" style="--pc:#e74c3c"><span>c</span><small>/k/</small></button>
+            <button type="button" class="phonics__key" data-sound="k" style="--pc:#3498db"><span>k</span><small>/k/</small></button>
+            <button type="button" class="phonics__key" data-sound="e" style="--pc:#f1c40f"><span>e</span><small>/e/</small></button>
+            <button type="button" class="phonics__key" data-sound="h" style="--pc:#ff4d8d"><span>h</span><small>/h/</small></button>
+            <button type="button" class="phonics__key" data-sound="r" style="--pc:#6bcb77"><span>r</span><small>/r/</small></button>
+            <button type="button" class="phonics__key" data-sound="m" style="--pc:#4d96ff"><span>m</span><small>/m/</small></button>
+            <button type="button" class="phonics__key" data-sound="d" style="--pc:#ff8c42"><span>d</span><small>/d/</small></button>
+            <button type="button" class="phonics__key" data-sound="g" style="--pc:#9b59b6"><span>g</span><small>/g/</small></button>
+            <button type="button" class="phonics__key" data-sound="o" style="--pc:#1abc9c"><span>o</span><small>/o/</small></button>
+            <button type="button" class="phonics__key" data-sound="u" style="--pc:#e63956"><span>u</span><small>/u/</small></button>
+            <button type="button" class="phonics__key" data-sound="l" style="--pc:#4d96ff"><span>l</span><small>/l/</small></button>
+            <button type="button" class="phonics__key" data-sound="f" style="--pc:#2ea44f"><span>f</span><small>/f/</small></button>
+            <button type="button" class="phonics__key" data-sound="b" style="--pc:#ff8c42"><span>b</span><small>/b/</small></button>
+            <button type="button" class="phonics__key" data-sound="ai" style="--pc:#9b59b6"><span>ai</span><small>/ai/</small></button>
+            <button type="button" class="phonics__key" data-sound="j" style="--pc:#1abc9c"><span>j</span><small>/j/</small></button>
+            <button type="button" class="phonics__key" data-sound="oa" style="--pc:#e74c3c"><span>oa</span><small>/oa/</small></button>
+            <button type="button" class="phonics__key" data-sound="ie" style="--pc:#3498db"><span>ie</span><small>/ie/</small></button>
+            <button type="button" class="phonics__key" data-sound="ee" style="--pc:#f1c40f"><span>ee</span><small>/ee/</small></button>
+          </div>
+          <p class="phonics__note" id="phonicsNote">Tap any sound tile to preview classroom-style letter sounds.</p>
+        </div>
+
+        <div class="curriculum__promise reveal">
+          <div>
+            <h3>Why parents choose our curriculum</h3>
+            <p>Academic strength + global skills + joyful phonics — one complete early years pathway.</p>
+          </div>
+          <ul>
+            <li>Premium classroom experience</li>
+            <li>Trained phonics educators</li>
+            <li>Progress updates for parents</li>
+            <li>Confident English foundation</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <section class="section section--soft programs" id="programs">
       <div class="container">
         <div class="section__head reveal">
           <p class="eyebrow">What We Offer</p>
           <h2>Our Programs</h2>
-          <p class="section__lead">Age-appropriate, fun and engaging programs designed for every stage of early childhood.</p>
+          <p class="section__lead">Age-appropriate pathways powered by CBSE, Cambridge-inspired learning and Jolly Phonics.</p>
         </div>
         <div class="programs__grid">
           <article class="program-card reveal">
@@ -228,10 +378,10 @@
             </div>
             <div class="program-card__body">
               <h3>Playgroup</h3>
-              <p>Gentle introduction to school life with sensory play, songs, and social bonding in a loving setting.</p>
+              <p>Gentle school readiness with sensory play, early listening skills and joyful sound exposure.</p>
               <ul class="program-card__list">
                 <li>Sensory play</li>
-                <li>Rhymes &amp; music</li>
+                <li>Sound awareness</li>
                 <li>Social skills</li>
               </ul>
               <button type="button" class="link-arrow" data-open-enroll>Enroll <span>→</span></button>
@@ -243,11 +393,11 @@
             </div>
             <div class="program-card__body">
               <h3>Nursery</h3>
-              <p>Creative exploration, early literacy and number sense through hands-on activities and storytelling.</p>
+              <p>Jolly Phonics begins here — letter sounds, stories and Cambridge-style discovery activities.</p>
               <ul class="program-card__list">
-                <li>Art &amp; craft</li>
-                <li>Phonics start</li>
-                <li>Story time</li>
+                <li>Jolly Phonics start</li>
+                <li>Inquiry play</li>
+                <li>Early numeracy</li>
               </ul>
               <button type="button" class="link-arrow" data-open-enroll>Enroll <span>→</span></button>
             </div>
@@ -258,11 +408,11 @@
             </div>
             <div class="program-card__body">
               <h3>LKG – UKG</h3>
-              <p>School readiness with language, maths, science curiosity and confidence-building group projects.</p>
+              <p>CBSE-aligned school readiness with blending, reading fluency and confident communication.</p>
               <ul class="program-card__list">
-                <li>School readiness</li>
-                <li>Maths &amp; language</li>
-                <li>Group projects</li>
+                <li>Reading &amp; blending</li>
+                <li>CBSE foundations</li>
+                <li>Primary readiness</li>
               </ul>
               <button type="button" class="link-arrow" data-open-enroll>Enroll <span>→</span></button>
             </div>
@@ -502,6 +652,10 @@
             <p>We welcome children from 2 to 6 years across Playgroup, Nursery, and LKG–UKG programs.</p>
           </details>
           <details class="faq__item">
+            <summary>What curriculum do you follow?</summary>
+            <p>We follow a CBSE-aligned early years framework with Cambridge-inspired inquiry learning and Jolly Phonics for letter sounds and early reading.</p>
+          </details>
+          <details class="faq__item">
             <summary>Is the campus CCTV monitored?</summary>
             <p>Yes. Classrooms, corridors, and outdoor areas are under CCTV for complete safety and peace of mind.</p>
           </details>
@@ -517,12 +671,54 @@
       </div>
     </section>
 
+    <section class="section daylife" id="daylife">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">A Day at School</p>
+          <h2>Structured Joy, Every Hour</h2>
+          <p class="section__lead">A premium daily rhythm that balances academics, phonics, play and care.</p>
+        </div>
+        <div class="timeline reveal">
+          <article class="timeline__item">
+            <span class="timeline__time">9:00</span>
+            <h3>Warm Welcome</h3>
+            <p>Attendance, circle time and happy morning greetings.</p>
+          </article>
+          <article class="timeline__item">
+            <span class="timeline__time">9:30</span>
+            <h3>Jolly Phonics</h3>
+            <p>Letter sounds, songs, actions and early reading fun.</p>
+          </article>
+          <article class="timeline__item">
+            <span class="timeline__time">10:30</span>
+            <h3>Concept Learning</h3>
+            <p>CBSE-aligned numeracy, language and discovery activities.</p>
+          </article>
+          <article class="timeline__item">
+            <span class="timeline__time">11:30</span>
+            <h3>Play &amp; Movement</h3>
+            <p>Outdoor games, motor skills and Cambridge-style inquiry play.</p>
+          </article>
+          <article class="timeline__item">
+            <span class="timeline__time">12:30</span>
+            <h3>Creative Hour</h3>
+            <p>Art, music, storytelling and celebrations of learning.</p>
+          </article>
+          <article class="timeline__item">
+            <span class="timeline__time">1:30</span>
+            <h3>Wrap-Up</h3>
+            <p>Reflection, hygiene routine and safe dispersal.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="cta-banner reveal">
       <div class="container cta-banner__inner">
         <div>
           <p class="eyebrow">Admissions Open</p>
-          <h2>Ready to help your little bud bloom?</h2>
-          <p>Join a joyful learning family in LB Nagar, Hyderabad. Limited seats for the new academic year.</p>
+          <h2>Give your child an international-standard start</h2>
+          <p>CBSE + Cambridge-inspired learning + Jolly Phonics — limited seats in LB Nagar, Hyderabad.</p>
         </div>
         <button type="button" class="btn btn--white" data-open-enroll>Start Enrollment</button>
       </div>
@@ -586,8 +782,8 @@
             <span>Message</span>
             <textarea name="message" rows="4" placeholder="How can we help?" required></textarea>
           </label>
-          <button type="submit" class="btn btn--pink btn--full">Send Message</button>
-          <p class="form-success" id="formSuccess" hidden>Thank you! We’ll get back to you soon.</p>
+          <button type="submit" class="btn btn--pink btn--full">Send on WhatsApp</button>
+          <p class="form-success" id="formSuccess" hidden>Opening WhatsApp with your message…</p>
         </form>
       </div>
     </section>
@@ -611,6 +807,7 @@
         <ul class="footer__links">
           <li><a href="#home">Home</a></li>
           <li><a href="#about">About</a></li>
+          <li><a href="#curriculum">Curriculum</a></li>
           <li><a href="#programs">Programs</a></li>
           <li><a href="#facilities">Facilities</a></li>
           <li><a href="#gallery">Gallery</a></li>
@@ -663,8 +860,8 @@
         </select>
       </label>
       <label><span>Child’s Age</span><input type="number" name="age" min="2" max="6" placeholder="Age" required /></label>
-      <button type="submit" class="btn btn--pink btn--full">Submit Application</button>
-      <p class="form-success" id="enrollSuccess" hidden>Received! Our team will contact you soon.</p>
+      <button type="submit" class="btn btn--pink btn--full">Send via WhatsApp</button>
+      <p class="form-success" id="enrollSuccess" hidden>Opening WhatsApp with your application…</p>
     </form>
   </dialog>
 
