@@ -3,31 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Little Buds Preschool — A Happy Place to Learn, Play and Grow</title>
-  <meta name="description" content="Little Buds Preschool in Vijayawada — play-based learning, safe environment, and caring teachers for ages 2–6." />
+  <title>Kidz Fun Learn — Pre-Primary School | Learn, Play and Grow</title>
+  <meta name="description" content="Kidz Fun Learn Pre-Primary School in LB Nagar, Hyderabad — play-based learning, safe environment, and caring teachers for ages 2–6." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <!-- Header -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="page-loader__mark">
+      <img src="assets/images/logo.jpg" alt="Kidz Fun Learn" />
+    </div>
+  </div>
+
   <header class="header" id="header">
     <div class="container header__inner">
       <a href="#home" class="logo">
-        <svg class="logo__icon" viewBox="0 0 64 64" aria-hidden="true">
-          <circle cx="32" cy="32" r="30" fill="#FFF5F0"/>
-          <ellipse cx="22" cy="28" rx="10" ry="14" fill="#FF6B9D" transform="rotate(-25 22 28)"/>
-          <ellipse cx="32" cy="22" rx="10" ry="14" fill="#FFD93D" transform="rotate(5 32 22)"/>
-          <ellipse cx="42" cy="28" rx="10" ry="14" fill="#6BCB77" transform="rotate(25 42 28)"/>
-          <ellipse cx="26" cy="38" rx="9" ry="12" fill="#4D96FF" transform="rotate(-15 26 38)"/>
-          <ellipse cx="38" cy="38" rx="9" ry="12" fill="#FF8C42" transform="rotate(15 38 38)"/>
-          <circle cx="32" cy="34" r="6" fill="#8B5E3C"/>
-        </svg>
-        <span class="logo__text">
-          <span class="logo__name">Little Buds</span>
-          <span class="logo__tag">Preschool</span>
-        </span>
+        <img class="logo__img" src="assets/images/logo.jpg" alt="Kidz Fun Learn Pre-Primary School" />
       </a>
 
       <nav class="nav" id="nav" aria-label="Main">
@@ -40,7 +33,7 @@
         <a href="#contact" class="nav__link">Contact</a>
       </nav>
 
-      <a href="#contact" class="btn btn--pink header__cta">Enroll Now</a>
+      <button type="button" class="btn btn--pink header__cta" data-open-enroll>Enroll Now</button>
 
       <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
         <span></span><span></span><span></span>
@@ -49,14 +42,13 @@
   </header>
 
   <main>
-    <!-- Hero -->
     <section class="hero" id="home">
       <div class="hero__blob hero__blob--pink"></div>
       <div class="hero__blob hero__blob--yellow"></div>
       <div class="hero__blob hero__blob--green"></div>
       <div class="container hero__grid">
-        <div class="hero__content">
-          <p class="eyebrow">Welcome to Little Buds</p>
+        <div class="hero__content reveal">
+          <p class="eyebrow">Welcome to Kidz Fun Learn</p>
           <h1 class="hero__title">
             A Happy Place to
             <span class="c-red">Learn</span>,
@@ -69,11 +61,19 @@
             in a safe, joyful environment where every child blossoms.
           </p>
           <div class="hero__actions">
-            <a href="#contact" class="btn btn--pink">Enroll Now</a>
+            <button type="button" class="btn btn--pink" data-open-enroll>Enroll Now</button>
             <a href="#about" class="btn btn--outline">Discover More</a>
           </div>
+          <div class="hero__trust">
+            <div class="hero__avatars" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=80&q=80" alt="" />
+              <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=80&q=80" alt="" />
+              <img src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?w=80&q=80" alt="" />
+            </div>
+            <p><strong>200+</strong> happy families trust Kidz Fun Learn</p>
+          </div>
         </div>
-        <div class="hero__visual">
+        <div class="hero__visual reveal">
           <div class="hero__frame">
             <img
               src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=800&q=80"
@@ -81,6 +81,14 @@
               width="560"
               height="620"
             />
+          </div>
+          <div class="hero__float hero__float--rating">
+            <span>★ 4.9</span>
+            <small>Parent Rating</small>
+          </div>
+          <div class="hero__float hero__float--safe">
+            <span>CCTV</span>
+            <small>Campus Secured</small>
           </div>
           <svg class="deco deco--sun" viewBox="0 0 80 80" aria-hidden="true">
             <circle cx="40" cy="40" r="18" fill="#FFD93D"/>
@@ -103,7 +111,7 @@
       </div>
 
       <div class="container">
-        <div class="features-bar">
+        <div class="features-bar reveal">
           <div class="feature-item">
             <div class="feature-item__icon" style="--c:#FF6B9D">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a4 4 0 014 4v1h1a3 3 0 010 6h-1v1a4 4 0 01-8 0v-1H7a3 3 0 010-6h1V6a4 4 0 014-4z"/><circle cx="9" cy="10" r="1" fill="currentColor"/><circle cx="15" cy="10" r="1" fill="currentColor"/></svg>
@@ -132,14 +140,34 @@
       </div>
     </section>
 
-    <!-- About -->
+    <section class="stats" id="stats" aria-label="School highlights">
+      <div class="container stats__grid">
+        <div class="stat-card reveal">
+          <strong class="stat-card__num" data-count="10">0</strong><span>+</span>
+          <p>Years of Care</p>
+        </div>
+        <div class="stat-card reveal">
+          <strong class="stat-card__num" data-count="200">0</strong><span>+</span>
+          <p>Happy Kids</p>
+        </div>
+        <div class="stat-card reveal">
+          <strong class="stat-card__num" data-count="15">0</strong><span>+</span>
+          <p>Expert Teachers</p>
+        </div>
+        <div class="stat-card reveal">
+          <strong class="stat-card__num" data-count="98">0</strong><span>%</span>
+          <p>Parent Satisfaction</p>
+        </div>
+      </div>
+    </section>
+
     <section class="section about" id="about">
       <div class="container about__grid">
-        <div class="about__media">
+        <div class="about__media reveal">
           <div class="about__img-wrap">
             <img
-              src="https://images.unsplash.com/photo-1571210862729-39b16eda9c0d?w=800&q=80"
-              alt="Preschool kids playing outdoors"
+              src="assets/images/about_school.png"
+              alt="Kidz Fun Learn school kids"
               width="560"
               height="420"
             />
@@ -149,11 +177,11 @@
             <span>Years of Care</span>
           </div>
         </div>
-        <div class="about__content">
+        <div class="about__content reveal">
           <p class="eyebrow">About Us</p>
           <h2>Where Little Hearts Bloom Every Day</h2>
           <p>
-            At Little Buds Preschool, we believe every child is unique and full of potential.
+            At Kidz Fun Learn, we believe every child is unique and full of potential.
             Our warm, stimulating spaces and experienced educators help children build
             confidence, curiosity and kindness through joyful discovery.
           </p>
@@ -185,106 +213,116 @@
       </div>
     </section>
 
-    <!-- Programs -->
     <section class="section section--soft programs" id="programs">
       <div class="container">
-        <div class="section__head">
+        <div class="section__head reveal">
           <p class="eyebrow">What We Offer</p>
           <h2>Our Programs</h2>
           <p class="section__lead">Age-appropriate, fun and engaging programs designed for every stage of early childhood.</p>
         </div>
         <div class="programs__grid">
-          <article class="program-card">
+          <article class="program-card reveal">
             <div class="program-card__img">
-              <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=600&q=80" alt="Toddler with colorful toys" />
-              <span class="program-card__age">2–3 Years</span>
+              <img src="assets/images/3.png" alt="Playgroup kids at Kidz Fun Learn" />
             </div>
             <div class="program-card__body">
               <h3>Playgroup</h3>
               <p>Gentle introduction to school life with sensory play, songs, and social bonding in a loving setting.</p>
-              <a href="#contact" class="link-arrow">Enroll <span>→</span></a>
+              <ul class="program-card__list">
+                <li>Sensory play</li>
+                <li>Rhymes &amp; music</li>
+                <li>Social skills</li>
+              </ul>
+              <button type="button" class="link-arrow" data-open-enroll>Enroll <span>→</span></button>
             </div>
           </article>
-          <article class="program-card">
+          <article class="program-card reveal">
             <div class="program-card__img">
-              <img src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?w=600&q=80" alt="Little kids painting together" />
-              <span class="program-card__age">3–4 Years</span>
+              <img src="assets/images/2.png" alt="Nursery kids at Kidz Fun Learn" />
             </div>
             <div class="program-card__body">
               <h3>Nursery</h3>
               <p>Creative exploration, early literacy and number sense through hands-on activities and storytelling.</p>
-              <a href="#contact" class="link-arrow">Enroll <span>→</span></a>
+              <ul class="program-card__list">
+                <li>Art &amp; craft</li>
+                <li>Phonics start</li>
+                <li>Story time</li>
+              </ul>
+              <button type="button" class="link-arrow" data-open-enroll>Enroll <span>→</span></button>
             </div>
           </article>
-          <article class="program-card">
+          <article class="program-card reveal">
             <div class="program-card__img">
-              <img src="https://images.unsplash.com/photo-1544776193-352d25ca82cd?w=600&q=80" alt="Happy preschool kids in class" />
-              <span class="program-card__age">4–6 Years</span>
+              <img src="assets/images/1.png" alt="LKG UKG kids at Kidz Fun Learn" />
             </div>
             <div class="program-card__body">
               <h3>LKG – UKG</h3>
               <p>School readiness with language, maths, science curiosity and confidence-building group projects.</p>
-              <a href="#contact" class="link-arrow">Enroll <span>→</span></a>
+              <ul class="program-card__list">
+                <li>School readiness</li>
+                <li>Maths &amp; language</li>
+                <li>Group projects</li>
+              </ul>
+              <button type="button" class="link-arrow" data-open-enroll>Enroll <span>→</span></button>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Facilities -->
     <section class="section facilities" id="facilities">
       <div class="container">
-        <div class="section__head">
+        <div class="section__head reveal">
           <p class="eyebrow">Our Campus</p>
           <h2>Our Facilities</h2>
           <p class="section__lead">Thoughtfully designed spaces that keep children safe, curious and comfortable every day.</p>
         </div>
         <div class="facilities__grid">
-          <article class="facility-card">
+          <article class="facility-card reveal">
             <div class="facility-card__media">
-              <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?w=400&q=80" alt="Kids in spacious classroom" />
+              <img src="assets/images/facility-1.png" alt="Spacious classrooms" />
             </div>
             <h3>Spacious Classrooms</h3>
           </article>
-          <article class="facility-card">
+          <article class="facility-card reveal">
             <div class="facility-card__media">
-              <img src="https://images.unsplash.com/photo-1571210862729-39b16eda9c0d?w=400&q=80" alt="Kids in outdoor play area" />
+              <img src="assets/images/facility-2.png" alt="Outdoor play area" />
             </div>
             <h3>Play Area</h3>
           </article>
-          <article class="facility-card">
-            <div class="facility-card__media facility-card__media--icon" style="--bg:#FFE8F0">
-              <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="12" width="32" height="24" rx="4" fill="#FF6B9D"/><rect x="14" y="18" width="8" height="6" rx="1" fill="#fff"/><rect x="26" y="18" width="8" height="6" rx="1" fill="#fff"/><circle cx="18" cy="30" r="3" fill="#FFD93D"/><circle cx="30" cy="30" r="3" fill="#4D96FF"/></svg>
+          <article class="facility-card reveal">
+            <div class="facility-card__media">
+              <img src="assets/images/facility-3.png" alt="Learning materials" />
             </div>
             <h3>Learning Materials</h3>
           </article>
-          <article class="facility-card">
-            <div class="facility-card__media facility-card__media--icon" style="--bg:#E8F4FF">
-              <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 10h10v28H14a2 2 0 01-2-2V10z" fill="#4D96FF"/><path d="M26 10h10v26a2 2 0 01-2 2H26V10z" fill="#6BCB77"/><path d="M14 14h6M14 20h6M28 14h6M28 20h6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+          <article class="facility-card reveal">
+            <div class="facility-card__media">
+              <img src="assets/images/facility-4.png" alt="Reading corner" />
             </div>
             <h3>Reading Corner</h3>
           </article>
-          <article class="facility-card">
+          <article class="facility-card reveal">
             <div class="facility-card__media">
-              <img src="https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=400&q=80" alt="Kids toys in activity area" />
+              <img src="assets/images/facility-5.png" alt="Activity area" />
             </div>
             <h3>Activity Area</h3>
           </article>
-          <article class="facility-card">
-            <div class="facility-card__media facility-card__media--icon" style="--bg:#E8FFF0">
-              <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="14" width="28" height="20" rx="3" fill="#6BCB77"/><circle cx="24" cy="24" r="6" fill="#fff"/><circle cx="24" cy="24" r="3" fill="#333"/><rect x="20" y="8" width="8" height="6" rx="2" fill="#4D96FF"/></svg>
+          <article class="facility-card reveal">
+            <div class="facility-card__media">
+              <img src="assets/images/facility-6.png" alt="Safety and security" />
             </div>
             <h3>Safety &amp; Security</h3>
           </article>
-          <article class="facility-card">
-            <div class="facility-card__media facility-card__media--icon" style="--bg:#FFF8E8">
-              <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 20h20v16a4 4 0 01-4 4H18a4 4 0 01-4-4V20z" fill="#4D96FF"/><path d="M18 20v-4a6 6 0 0112 0v4" fill="none" stroke="#4D96FF" stroke-width="3"/><circle cx="24" cy="30" r="3" fill="#fff"/></svg>
+          <article class="facility-card reveal">
+            <div class="facility-card__media">
+              <img src="assets/images/facility-7.png" alt="Hygiene and cleanliness" />
             </div>
             <h3>Hygiene &amp; Cleanliness</h3>
           </article>
-          <article class="facility-card">
-            <div class="facility-card__media facility-card__media--icon" style="--bg:#FFF3E0">
-              <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="20" width="28" height="14" rx="3" fill="#FFD93D"/><path d="M34 24h4l4 6v4h-8V24z" fill="#FF8C42"/><circle cx="14" cy="34" r="4" fill="#333"/><circle cx="30" cy="34" r="4" fill="#333"/><rect x="10" y="24" width="8" height="6" rx="1" fill="#fff"/></svg>
+          <article class="facility-card reveal">
+            <div class="facility-card__media">
+              <img src="assets/images/facility-8.png" alt="School transportation" />
             </div>
             <h3>Transportation</h3>
           </article>
@@ -292,113 +330,120 @@
       </div>
     </section>
 
-    <!-- Activities -->
     <section class="section section--soft activities" id="activities">
       <div class="container">
-        <div class="section__head">
+        <div class="section__head reveal">
           <p class="eyebrow">Learning Through Fun</p>
           <h2>Our Activities</h2>
           <p class="section__lead">A rich mix of creative, physical and joyful experiences that spark every child’s growth.</p>
         </div>
         <div class="activities__grid">
-          <div class="activity-item" style="--c:#FF6B9D">
-            <div class="activity-item__icon">🎨</div>
+          <article class="activity-item activity-item--photo reveal" style="--c:#FF6B9D">
+            <div class="activity-item__media"><img src="assets/images/activity-1.png" alt="Art and craft activity" /></div>
             <h3>Art &amp; Craft</h3>
-          </div>
-          <div class="activity-item" style="--c:#4D96FF">
-            <div class="activity-item__icon">✏️</div>
+          </article>
+          <article class="activity-item activity-item--photo reveal" style="--c:#4D96FF">
+            <div class="activity-item__media"><img src="assets/images/activity-2.png" alt="Drawing activity" /></div>
             <h3>Drawing</h3>
-          </div>
-          <div class="activity-item" style="--c:#FFD93D">
-            <div class="activity-item__icon">🎵</div>
+          </article>
+          <article class="activity-item activity-item--photo reveal" style="--c:#FFD93D">
+            <div class="activity-item__media"><img src="assets/images/activity-3.png" alt="Music and dance activity" /></div>
             <h3>Music &amp; Dance</h3>
-          </div>
-          <div class="activity-item" style="--c:#6BCB77">
-            <div class="activity-item__icon">📖</div>
+          </article>
+          <article class="activity-item activity-item--photo reveal" style="--c:#6BCB77">
+            <div class="activity-item__media"><img src="assets/images/activity-4.png" alt="Storytelling activity" /></div>
             <h3>Storytelling</h3>
-          </div>
-          <div class="activity-item" style="--c:#FF8C42">
-            <div class="activity-item__icon">🎤</div>
+          </article>
+          <article class="activity-item activity-item--photo reveal" style="--c:#FF8C42">
+            <div class="activity-item__media"><img src="assets/images/activity-5.png" alt="Rhymes activity" /></div>
             <h3>Rhymes</h3>
-          </div>
-          <div class="activity-item" style="--c:#9B59B6">
-            <div class="activity-item__icon">⚽</div>
+          </article>
+          <article class="activity-item activity-item--photo reveal" style="--c:#9B59B6">
+            <div class="activity-item__media"><img src="assets/images/activity-6.png" alt="Outdoor games activity" /></div>
             <h3>Outdoor Games</h3>
-          </div>
-          <div class="activity-item" style="--c:#1ABC9C">
-            <div class="activity-item__icon">🧩</div>
+          </article>
+          <article class="activity-item activity-item--photo reveal" style="--c:#1ABC9C">
+            <div class="activity-item__media"><img src="assets/images/activity-7.png" alt="Fun learning activity" /></div>
             <h3>Fun Learning</h3>
-          </div>
-          <div class="activity-item" style="--c:#E74C3C">
-            <div class="activity-item__icon">🎉</div>
+          </article>
+          <article class="activity-item activity-item--photo reveal" style="--c:#E74C3C">
+            <div class="activity-item__media"><img src="assets/images/activity-8.png" alt="Celebrations activity" /></div>
             <h3>Celebrations</h3>
-          </div>
+          </article>
+          <article class="activity-item activity-item--photo reveal" style="--c:#4D96FF">
+            <div class="activity-item__media"><img src="assets/images/activity-9.png" alt="Group learning activity" /></div>
+            <h3>Group Learning</h3>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Gallery -->
     <section class="section gallery" id="gallery">
       <div class="container">
-        <div class="section__head">
+        <div class="section__head reveal">
           <p class="eyebrow">Memories</p>
           <h2>Our Gallery</h2>
-          <p class="section__lead">Glimpses of laughter, learning and celebrations at Little Buds.</p>
+          <p class="section__lead">Glimpses of laughter, learning and celebrations at Kidz Fun Learn.</p>
         </div>
-        <div class="gallery__filters" role="tablist">
+        <div class="gallery__filters reveal" role="tablist">
           <button class="filter-btn active" data-filter="all">All</button>
           <button class="filter-btn" data-filter="events">School Events</button>
           <button class="filter-btn" data-filter="classes">Classes</button>
           <button class="filter-btn" data-filter="celebrations">Celebrations</button>
         </div>
         <div class="gallery__grid">
-          <figure class="gallery__item" data-cat="classes">
+          <figure class="gallery__item reveal" data-cat="classes" data-lightbox>
             <img src="https://images.unsplash.com/photo-1544776193-352d25ca82cd?w=600&q=80" alt="Little kids in classroom" />
+            <figcaption>Classroom Fun</figcaption>
           </figure>
-          <figure class="gallery__item" data-cat="events">
+          <figure class="gallery__item reveal" data-cat="events" data-lightbox>
             <img src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?w=600&q=80" alt="Kids art event" />
+            <figcaption>Art Day</figcaption>
           </figure>
-          <figure class="gallery__item" data-cat="celebrations">
+          <figure class="gallery__item reveal" data-cat="celebrations" data-lightbox>
             <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=600&q=80" alt="Toddler celebration fun" />
+            <figcaption>Celebration</figcaption>
           </figure>
-          <figure class="gallery__item" data-cat="classes">
+          <figure class="gallery__item reveal" data-cat="classes" data-lightbox>
             <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?w=600&q=80" alt="Preschool kids learning together" />
+            <figcaption>Learning Time</figcaption>
           </figure>
-          <figure class="gallery__item" data-cat="celebrations">
+          <figure class="gallery__item reveal" data-cat="celebrations" data-lightbox>
             <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=600&q=80" alt="Happy preschool kid celebration" />
+            <figcaption>Happy Moments</figcaption>
           </figure>
-          <figure class="gallery__item" data-cat="events">
+          <figure class="gallery__item reveal" data-cat="events" data-lightbox>
             <img src="https://images.unsplash.com/photo-1571210862729-39b16eda9c0d?w=600&q=80" alt="Kids outdoor school activity" />
+            <figcaption>Outdoor Play</figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <!-- Team -->
     <section class="section section--soft team" id="team">
       <div class="container">
-        <div class="section__head">
+        <div class="section__head reveal">
           <p class="eyebrow">Meet Our Educators</p>
           <h2>Our Team</h2>
           <p class="section__lead">Caring professionals dedicated to your child’s happiness and growth.</p>
         </div>
         <div class="team__grid">
-          <article class="team-card">
+          <article class="team-card reveal">
             <div class="team-card__photo team-card__avatar" style="--bg:#FFE0EC; --fg:#FF4D8D" aria-hidden="true">AR</div>
             <h3>Mrs. Anjali Rao</h3>
             <p>Principal</p>
           </article>
-          <article class="team-card">
+          <article class="team-card reveal">
             <div class="team-card__photo team-card__avatar" style="--bg:#E8F4FF; --fg:#4D96FF" aria-hidden="true">PK</div>
             <h3>Mrs. Priya K</h3>
             <p>Class Teacher</p>
           </article>
-          <article class="team-card">
+          <article class="team-card reveal">
             <div class="team-card__photo team-card__avatar" style="--bg:#E8FFF0; --fg:#2EA44F" aria-hidden="true">SM</div>
             <h3>Mrs. Sneha M</h3>
             <p>Class Teacher</p>
           </article>
-          <article class="team-card">
+          <article class="team-card reveal">
             <div class="team-card__photo team-card__avatar" style="--bg:#FFF3E0; --fg:#FF8C42" aria-hidden="true">DR</div>
             <h3>Mrs. Divya R</h3>
             <p>Activity Teacher</p>
@@ -407,10 +452,84 @@
       </div>
     </section>
 
-    <!-- Contact -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Parent Love</p>
+          <h2>What Parents Say</h2>
+          <p class="section__lead">Real words from families who chose Kidz Fun Learn for their little ones.</p>
+        </div>
+        <div class="testimonials__track reveal" id="testimonialTrack">
+          <article class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p>“My daughter runs to school every morning. The teachers are so warm and the play-based learning is wonderful.”</p>
+            <div class="testimonial-card__author">
+              <strong>Mrs. Lakshmi</strong>
+              <span>Parent of Ananya (Nursery)</span>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p>“Safe campus, caring staff, and lots of activities. We feel completely confident leaving our son here.”</p>
+            <div class="testimonial-card__author">
+              <strong>Mr. Ravi Kumar</strong>
+              <span>Parent of Arjun (LKG)</span>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p>“From rhymes to outdoor games, every day is joyful. Kidz Fun Learn truly feels like a second home.”</p>
+            <div class="testimonial-card__author">
+              <strong>Mrs. Meena</strong>
+              <span>Parent of Sriya (Playgroup)</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft faq" id="faq">
+      <div class="container faq__wrap">
+        <div class="section__head reveal">
+          <p class="eyebrow">Got Questions?</p>
+          <h2>Frequently Asked</h2>
+          <p class="section__lead">Quick answers for parents starting their Kidz Fun Learn journey.</p>
+        </div>
+        <div class="faq__list reveal">
+          <details class="faq__item" open>
+            <summary>What ages do you accept?</summary>
+            <p>We welcome children from 2 to 6 years across Playgroup, Nursery, and LKG–UKG programs.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Is the campus CCTV monitored?</summary>
+            <p>Yes. Classrooms, corridors, and outdoor areas are under CCTV for complete safety and peace of mind.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Do you provide transportation?</summary>
+            <p>Yes, safe school transport is available on select routes in and around LB Nagar, Hyderabad.</p>
+          </details>
+          <details class="faq__item">
+            <summary>How can I book a campus visit?</summary>
+            <p>Use the Enroll Now form or contact us by phone/WhatsApp — we’ll schedule a convenient visit for your family.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner reveal">
+      <div class="container cta-banner__inner">
+        <div>
+          <p class="eyebrow">Admissions Open</p>
+          <h2>Ready to help your little bud bloom?</h2>
+          <p>Join a joyful learning family in LB Nagar, Hyderabad. Limited seats for the new academic year.</p>
+        </div>
+        <button type="button" class="btn btn--white" data-open-enroll>Start Enrollment</button>
+      </div>
+    </section>
+
     <section class="section contact" id="contact">
       <div class="container contact__grid">
-        <div class="contact__info">
+        <div class="contact__info reveal">
           <p class="eyebrow">Get In Touch</p>
           <h2>Contact Us</h2>
           <p>We’d love to hear from you. Reach out to visit the campus or begin enrollment.</p>
@@ -421,7 +540,7 @@
               </span>
               <div>
                 <strong>Phone</strong>
-                <a href="tel:+919876543210">+91 98765 43210</a>
+                <a href="tel:+918688734252">+91 86887 34252</a>
               </div>
             </li>
             <li>
@@ -439,12 +558,20 @@
               </span>
               <div>
                 <strong>Location</strong>
-                <span>Vijayawada, Andhra Pradesh</span>
+                <span>LB Nagar, Hyderabad</span>
               </div>
             </li>
           </ul>
+          <div class="contact__map" aria-hidden="true">
+            <iframe
+              title="Kidz Fun Learn location map"
+              src="https://maps.google.com/maps?q=LB%20Nagar%20Hyderabad&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
         </div>
-        <form class="contact__form" id="contactForm">
+        <form class="contact__form reveal" id="contactForm">
           <h3>Send Us a Message</h3>
           <label>
             <span>Name</span>
@@ -465,7 +592,6 @@
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="footer">
     <div class="footer__wave" aria-hidden="true">
       <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
@@ -475,19 +601,7 @@
     <div class="container footer__grid">
       <div class="footer__brand">
         <a href="#home" class="logo logo--light">
-          <svg class="logo__icon" viewBox="0 0 64 64" aria-hidden="true">
-            <circle cx="32" cy="32" r="30" fill="#1a3a5c"/>
-            <ellipse cx="22" cy="28" rx="10" ry="14" fill="#FF6B9D" transform="rotate(-25 22 28)"/>
-            <ellipse cx="32" cy="22" rx="10" ry="14" fill="#FFD93D" transform="rotate(5 32 22)"/>
-            <ellipse cx="42" cy="28" rx="10" ry="14" fill="#6BCB77" transform="rotate(25 42 28)"/>
-            <ellipse cx="26" cy="38" rx="9" ry="12" fill="#4D96FF" transform="rotate(-15 26 38)"/>
-            <ellipse cx="38" cy="38" rx="9" ry="12" fill="#FF8C42" transform="rotate(15 38 38)"/>
-            <circle cx="32" cy="34" r="6" fill="#8B5E3C"/>
-          </svg>
-          <span class="logo__text">
-            <span class="logo__name">Little Buds</span>
-            <span class="logo__tag">Preschool</span>
-          </span>
+          <img class="logo__img logo__img--footer" src="assets/images/logo.jpg" alt="Kidz Fun Learn Pre-Primary School" />
         </a>
         <p>A happy place to learn, play and grow — nurturing young minds with love and creativity.</p>
       </div>
@@ -513,28 +627,57 @@
       <div>
         <h4>Contact Info</h4>
         <ul class="footer__links">
-          <li>+91 98765 43210</li>
+          <li>+91 86887 34252</li>
           <li>hello@littlebuds.edu.in</li>
-          <li>Vijayawada, AP</li>
+          <li>LB Nagar, Hyderabad</li>
         </ul>
         <div class="footer__social">
-          <a href="#" aria-label="Facebook">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
-          </a>
-          <a href="#" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
-          </a>
-          <a href="#" aria-label="YouTube">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#0B2540"/></svg>
-          </a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#0B2540"/></svg></a>
         </div>
       </div>
     </div>
     <div class="footer__bottom">
       <div class="footer__grass" aria-hidden="true"></div>
-      <p>© 2025 Little Buds Preschool. All Rights Reserved.</p>
+      <p>© 2025 Kidz Fun Learn Pre-Primary School. All Rights Reserved.</p>
     </div>
   </footer>
+
+  <dialog class="enroll-modal" id="enrollModal">
+    <form class="enroll-modal__form" id="enrollForm" method="dialog">
+      <button type="button" class="enroll-modal__close" id="enrollClose" aria-label="Close">×</button>
+      <p class="eyebrow">Admissions</p>
+      <h2>Enroll Your Child</h2>
+      <p class="enroll-modal__lead">Share a few details and we’ll call you back shortly.</p>
+      <label><span>Parent Name</span><input type="text" name="parent" required placeholder="Your full name" /></label>
+      <label><span>Phone</span><input type="tel" name="phone" required placeholder="+91" /></label>
+      <label>
+        <span>Program</span>
+        <select name="program" required>
+          <option value="">Select program</option>
+          <option>Playgroup (2–3 Years)</option>
+          <option>Nursery (3–4 Years)</option>
+          <option>LKG – UKG (4–6 Years)</option>
+        </select>
+      </label>
+      <label><span>Child’s Age</span><input type="number" name="age" min="2" max="6" placeholder="Age" required /></label>
+      <button type="submit" class="btn btn--pink btn--full">Submit Application</button>
+      <p class="form-success" id="enrollSuccess" hidden>Received! Our team will contact you soon.</p>
+    </form>
+  </dialog>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Close image">×</button>
+    <img id="lightboxImg" alt="" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <a class="whatsapp-fab" href="https://wa.me/918688734252?text=Hi%20Kidz%20Fun%20Learn%2C%20I%20want%20admission%20details" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11 11 0 004.1 17.7L3 21.5l3.9-1A11 11 0 1020.5 3.5zM12 20a9 9 0 01-4.6-1.3l-.3-.2-2.3.6.6-2.2-.2-.3A9 9 0 1112 20zm5-6.6c-.3-.1-1.6-.8-1.9-.9s-.4-.1-.6.1-.7.9-.8 1-.3.2-.6.1a7.3 7.3 0 01-2.1-1.3 8 8 0 01-1.5-1.8c-.2-.3 0-.4.1-.6l.4-.5c.1-.1.2-.3.3-.4s0-.3 0-.4-.6-1.5-.8-2-.2-.5-.5-.5h-.4c-.2 0-.4.1-.6.3a2 2 0 00-.6 1.5 3.5 3.5 0 00.7 1.8c.1.2 1.3 2.1 3.2 2.9a11 11 0 002 .7 2.7 2.7 0 001.5.1 2.7 2.7 0 001.6-1.1 2.1 2.1 0 00.1-1.1c-.1-.1-.3-.2-.6-.3z"/></svg>
+  </a>
+
+  <button type="button" class="back-top" id="backTop" aria-label="Back to top">↑</button>
 
   <script src="js/main.js"></script>
 </body>
